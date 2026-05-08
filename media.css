@@ -1,0 +1,127 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+@media screen and (max-width:1000px){
+    .box{
+        height: fit-content;
+    }
+}
+@media screen and (max-width:920px){
+    nav ul{
+        gap: 20px;
+    }
+    .six-con{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .review{
+        flex-grow: 1;
+    }
+}
+@media screen and (max-width:850px){
+    nav ul, .in{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    .six-inner{
+        padding: 0 10px;
+    }
+    .newsletter h2{
+        font-size:50px ;
+    }
+}
+@media screen and (max-width:740px){
+    .fourth-container{
+        flex-wrap: wrap;
+    }
+    .six-content{
+        flex-wrap: wrap;
+    }
+     .nine-conton{
+        flex-wrap: wrap;
+    }
+}
+@media screen and (max-width:670px){
+    .carde{
+        flex-grow: 1;
+    }
+    .team-cards{
+        flex-wrap: wrap;
+    }
+    .team-card{
+        flex-grow: 1;
+    }
+    .ten-card{
+        flex-wrap: wrap;
+    }
+    .newsletter h2{
+        font-size: 30px;
+    }
+}
+@media screen and (max-width:600px){
+    .newsletter{
+        flex-wrap: wrap;
+        gap: 20px 0;
+    }
+    .news-letter{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+@media screen and (max-width:580px){
+    .contain{
+        margin-bottom: 100px;
+    }
+}
+@media screen and (max-width:500px){
+    .second-box p{
+        width: 400px;
+    }
+    .card{
+        height: 400px;
+        width: 300px;
+    }
+    .card .img-holder{
+        height: 200px;
+    }
+    .img-holder img{
+        height: 100%;
+    }
+    .client img{
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-top: 10px;
+    }
+    .review{
+        width: 250px;
+         left: 10px;
+    }
+}
+@media screen and (max-width:430px){
+    .yet{
+        font-size: 40px;
+    }
+     .second-box p{
+        font-size: 13px;
+        width: 300px;
+        font-weight: lighter;
+    }
+    .client{
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width:){
+    
+}
